@@ -1,11 +1,26 @@
 name: HA MCP
-version: "0.1.1"
+version: "0.2.0"
 slug: ha_mcp
 description: MCP server per controllare e configurare Home Assistant da Claude
 arch: [aarch64, amd64]
 homeassistant_api: true
 hassio_api: true
 hassio_role: admin
+map:
+  - type: homeassistant_config
+    read_only: false
+  - type: all_app_configs
+    read_only: false
+  - type: local_apps
+    read_only: false
+  - type: share
+    read_only: false
+  - type: media
+    read_only: false
+  - type: ssl
+    read_only: false
+  - type: backup
+    read_only: false
 ports:
   8099/tcp: 8099
 options:
